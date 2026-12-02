@@ -1,5 +1,5 @@
-# Hi there! 👾 I'm Vaskar Amatya 
-Computer Engineering || Backend 
+# Hey there! It's Vaskar Amatya 👾
+# Computer Engineering || Backend 
 
 
 ## 🌐 Socials:
